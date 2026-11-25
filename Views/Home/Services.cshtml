@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Secondary";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="text-center mt-5">
+
+    <h1>Welcome to Secondary Controller</h1>
+
+    <p>This is my second controller practice page.</p>
+
+    <button class="btn btn-primary" onclick="trollMe()">
+        Click Me
+    </button>
+
+    <h3 id="message" class="mt-4 text-danger"></h3>
+
+</div>
+
+@section Scripts {
+    <script>
+        function trollMe() {
+
+            let messages = [
+                "Oh, you clicked it. Fascinating.",
+                "And what exactly did you expect?",
+                "Well, that was anticlimactic, innit?",
+                "Anyway, moving on.",
+                "This could've been an email."
+            ];
+
+            let random = Math.floor(Math.random() * messages.length);
+
+            document.getElementById("message").innerText = messages[random];
+        }
+    </script>
+}
