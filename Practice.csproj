@@ -8,6 +8,9 @@
 
   <ItemGroup>
     <Folder Include="Views\Shared\" />
+    <Folder Include="wwwroot\CSS\" />
+    <Folder Include="wwwroot\JS\" />
+    <Folder Include="wwwroot\Lib\" />
   </ItemGroup>
 
 </Project>

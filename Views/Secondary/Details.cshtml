@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Secondary";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>@ViewBag.headPage</h1>
+<p>@ViewData["bodyPage"]</p>
+@* ViewData & ViewBag CrossWorks *@
+@* <h1>@ViewBag.bodyPage</h1> <h1>@ViewData["headPage"]</h1> *@
+
+<p>@TempData["h2Page"]</p>
+<button class="btn btn-primary">
+    Click Me
+</button>
