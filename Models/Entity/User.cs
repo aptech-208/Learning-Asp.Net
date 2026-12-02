@@ -2,7 +2,7 @@
 
 namespace Practice.Models.Entity
 {
-    public class Users
+    public class User
     {
         public int Id { get; set; }
 
@@ -10,8 +10,8 @@ namespace Practice.Models.Entity
 
         public string Email { get; set; }
 
-        public UsersRoles roles { get; set; } = UsersRoles.User;
+        public UserRoles roles { get; set; } = UserRoles.User;
 
-        public UsersStatus status { get; set; } = UsersStatus.Active;
+        public UserStatus status { get; set; } = UserStatus.Active;
     }
 }

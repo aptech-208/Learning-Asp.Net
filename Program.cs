@@ -1,3 +1,6 @@
+using Microsoft.EntityFrameworkCore;
+using Practice.Data;
+
 namespace Practice
 {
     public class Program
@@ -5,7 +8,12 @@ namespace Practice
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
             builder.Services.AddControllersWithViews();
+
+            var Key = builder.Configuration.GetConnectionString("DefaultConnection");
+            builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlServer(Key));
+
             var app = builder.Build();
 
             //app.MapGet("/", () => "Hello World!");
