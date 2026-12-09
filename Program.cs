@@ -17,7 +17,13 @@ namespace Practice
             var app = builder.Build();
 
             //app.MapGet("/", () => "Hello World!");
-            app.MapControllers(); //Attribute Routing
+            //app.MapControllers(); //Attribute Routing
+
+            app.UseStaticFiles();
+
+            app.UseRouting();
+
+            app.UseAuthorization();
 
             app.MapStaticAssets(); // Conventional
             app.MapControllerRoute(
